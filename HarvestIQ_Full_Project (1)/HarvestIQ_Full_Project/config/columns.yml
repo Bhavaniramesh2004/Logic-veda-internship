@@ -1,0 +1,28 @@
+purchase_required:
+  - TXN_NO
+  - TXN_DATE
+  - TYPE
+  - PARTY_CODE
+  - VARIETY
+  - GRADE
+  - QTY
+  - UNIT
+  - RATE
+  - MOISTURE
+optional:
+  - AMOUNT
+  - MARKET
+  - PAY_DATE
+  - DEDUCTION_KG
+  - REMARKS
+personal_columns_to_drop:
+  - PARTY_NAME
+  - MOBILE
+purchase_types:
+  - PUR
+  - PURCHASE
+  - KAPAS KHARIDI
+units:
+  Man: 20
+  Qtl: 100
+  Kg: 1
